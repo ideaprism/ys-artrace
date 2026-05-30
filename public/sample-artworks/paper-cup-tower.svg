@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">종이컵 구조물</title>
+  <desc id="desc">종이컵을 반복해 쌓은 구조물을 학생 조소처럼 표현한 샘플</desc>
+  <rect width="840" height="630" fill="#e7eee8"/>
+  <ellipse cx="432" cy="548" rx="282" ry="44" fill="#6f8173" opacity=".22"/>
+  <g fill="#f8f4e9" stroke="#6a766b" stroke-width="6">
+    <path d="M389 88h92l-15 73h-62z"/>
+    <path d="M331 170h92l-15 73h-62z"/>
+    <path d="M447 170h92l-15 73h-62z"/>
+    <path d="M274 252h92l-15 73h-62z"/>
+    <path d="M389 252h92l-15 73h-62z"/>
+    <path d="M504 252h92l-15 73h-62z"/>
+    <path d="M216 334h92l-15 73h-62z"/>
+    <path d="M331 334h92l-15 73h-62z"/>
+    <path d="M447 334h92l-15 73h-62z"/>
+    <path d="M562 334h92l-15 73h-62z"/>
+    <path d="M159 416h92l-15 73h-62z"/>
+    <path d="M274 416h92l-15 73h-62z"/>
+    <path d="M389 416h92l-15 73h-62z"/>
+    <path d="M504 416h92l-15 73h-62z"/>
+    <path d="M619 416h92l-15 73h-62z"/>
+  </g>
+  <path d="M440 96c-60 153-104 286-146 430M435 99c63 156 105 285 148 426M191 455c152-38 313-45 485 2" fill="none" stroke="#b0574b" stroke-width="7" stroke-linecap="round" opacity=".58"/>
+  <path d="M219 518c132 16 287 22 444 2" fill="none" stroke="#273333" stroke-width="9" stroke-linecap="round" opacity=".28"/>
+</svg>

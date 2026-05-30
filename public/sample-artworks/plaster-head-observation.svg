@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">석고상 관찰</title>
+  <desc id="desc">석고상 명암을 연필과 목탄 느낌으로 그린 소묘 샘플</desc>
+  <rect width="840" height="630" fill="#efefeb"/>
+  <rect x="74" y="60" width="692" height="510" fill="#f8f8f3" stroke="#d3d0c7" stroke-width="5"/>
+  <path d="M408 112c78 7 127 63 124 147-2 79-43 133-111 139-70 6-126-44-139-121-15-90 41-172 126-165z" fill="#d8d5cc" stroke="#4e5554" stroke-width="8"/>
+  <path d="M323 390c56 45 144 45 197 0l37 111H287z" fill="#c9c5ba" stroke="#4e5554" stroke-width="8"/>
+  <path d="M376 170c-44 35-62 94-47 151 14 53 48 83 94 90-72 0-130-51-140-128-10-78 27-143 93-113z" fill="#9da09b" opacity=".38"/>
+  <path d="M390 244c23-10 46-9 68 0M374 299c42 17 80 18 116 0M408 334c13 8 27 8 41 0" fill="none" stroke="#4e5554" stroke-width="7" stroke-linecap="round" opacity=".8"/>
+  <path d="M479 131c77 62 90 199 13 286" fill="none" stroke="#777b76" stroke-width="14" stroke-linecap="round" opacity=".24"/>
+  <path d="M150 126c134 20 230 12 333-15M139 177c154 12 295 3 434-22M137 229c165 4 332-6 513-30M143 284c148 6 317-11 546-40M147 343c184 18 371 0 540-36M139 411c165 14 336 5 568-47M153 480c159 17 344 16 511-40" fill="none" stroke="#202827" stroke-width="3" stroke-linecap="round" opacity=".12"/>
+</svg>

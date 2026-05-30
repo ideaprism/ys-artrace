@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">비 온 뒤 대나무</title>
+  <desc id="desc">먹의 농담과 여백으로 대나무를 표현한 동양화 샘플</desc>
+  <rect width="840" height="630" fill="#eef2e9"/>
+  <path d="M194 640c19-164 32-329 39-515M328 640c17-186 30-372 39-559M500 640c17-154 30-314 38-480M660 640c14-134 28-279 40-436" fill="none" stroke="#1f3c31" stroke-width="16" stroke-linecap="round" opacity=".88"/>
+  <path d="M216 177h48M207 296h48M196 423h47M352 154h50M344 289h49M333 445h48M524 245h48M516 382h48M684 312h46M671 438h48" stroke="#1f3c31" stroke-width="8" stroke-linecap="round" opacity=".75"/>
+  <path d="M229 216c-54-46-104-62-156-50 40 40 91 55 156 50zM245 262c64-47 130-62 204-41-55 42-121 56-204 41zM365 196c-45-42-97-61-157-57 46 45 96 63 157 57zM382 355c79-45 149-55 219-30-64 42-135 52-219 30zM535 291c-55-48-111-70-168-66 47 48 101 70 168 66zM684 389c-43-41-89-61-139-59 35 39 81 59 139 59z" fill="#2f6f56" opacity=".78"/>
+  <path d="M85 104c161 40 298 26 428-41M78 544c203-58 414-67 635-28" fill="none" stroke="#516e65" stroke-width="9" stroke-linecap="round" opacity=".14"/>
+  <path d="M113 82c54 109 65 239 32 389M719 82c-72 116-91 246-62 391" fill="none" stroke="#1f3c31" stroke-width="6" stroke-linecap="round" opacity=".13"/>
+</svg>

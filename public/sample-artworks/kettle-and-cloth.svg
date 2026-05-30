@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">주전자와 천</title>
+  <desc id="desc">목탄으로 주전자와 천을 그린 학생 소묘 샘플</desc>
+  <rect width="840" height="630" fill="#e9e9e5"/>
+  <path d="M67 430c109-57 195-56 297-19 99 35 197 29 323-12 49-16 86-21 120-9v146H67z" fill="#cfcfc8"/>
+  <path d="M292 263c33-82 165-91 219-20 47 63 25 177-64 209-86 31-180-19-180-104 0-31 13-63 25-85z" fill="#8c9495" stroke="#2b3333" stroke-width="10"/>
+  <path d="M499 287c73-25 137 19 139 85 2 65-60 111-128 89" fill="none" stroke="#2b3333" stroke-width="16" stroke-linecap="round"/>
+  <path d="M333 218c-4-52 110-61 122-10" fill="#a8afb0" stroke="#2b3333" stroke-width="10"/>
+  <path d="M390 123l56 84H335z" fill="#7c8586" stroke="#2b3333" stroke-width="9"/>
+  <path d="M268 350c-66 14-115 48-149 100M510 422c71 3 127 35 172 84M81 483c106-22 184-16 281 20M347 511c132-67 260-89 406-37" fill="none" stroke="#202827" stroke-width="8" stroke-linecap="round" opacity=".42"/>
+  <path d="M366 236c-63 46-80 121-40 182M437 238c67 61 69 151 12 202" fill="none" stroke="#f3f4f0" stroke-width="12" stroke-linecap="round" opacity=".32"/>
+  <path d="M126 120c164 39 339 35 526-7M119 180c205 48 404 46 612-10M101 246c205 42 419 38 642-16M96 314c219 44 440 46 662-6" fill="none" stroke="#202827" stroke-width="3" stroke-linecap="round" opacity=".11"/>
+</svg>

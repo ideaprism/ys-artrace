@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">방과 후 책상</title>
+  <desc id="desc">책상 위 물감과 노트를 학생풍으로 그린 서양화 샘플</desc>
+  <rect width="840" height="630" fill="#f2ddc9"/>
+  <path d="M0 434c152-36 300-20 437 8 147 31 271 36 403-12v200H0z" fill="#c98f68"/>
+  <path d="M74 134h330v245H74z" fill="#8bb6c8" opacity=".82"/>
+  <path d="M103 160c82-20 183-13 268 9M103 206c91 9 186-7 266 2M104 251c88-2 169 5 259 13M99 302c98-10 178 10 270 4" fill="none" stroke="#31546b" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <path d="M470 170l216 52-56 168-230-46z" fill="#fff5df" stroke="#5c4b36" stroke-width="7"/>
+  <path d="M506 216c42-8 81 3 122 16M494 259c57 2 99 10 139 22M484 303c54-3 83 7 124 20" stroke="#a36a4b" stroke-width="8" stroke-linecap="round" opacity=".55"/>
+  <circle cx="255" cy="462" r="55" fill="#d95d4c"/>
+  <path d="M232 421c21-23 60-18 78 10" fill="none" stroke="#853d35" stroke-width="7" stroke-linecap="round"/>
+  <path d="M592 425c55-25 108-13 130 19 19 28 5 72-32 88-42 19-106-5-127-39-19-31-3-54 29-68z" fill="#edd66d" stroke="#8f7b32" stroke-width="7"/>
+  <path d="M545 502l-205 53" stroke="#263333" stroke-width="14" stroke-linecap="round"/>
+  <path d="M546 502l41 5-30 26z" fill="#f2c28d"/>
+  <path d="M64 530c134 28 285 16 415-6 92-16 176-12 286 28" fill="none" stroke="#764b39" stroke-width="9" stroke-linecap="round" opacity=".35"/>
+</svg>

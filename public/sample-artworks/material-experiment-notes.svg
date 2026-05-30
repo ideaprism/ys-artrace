@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">재료 실험 노트</title>
+  <desc id="desc">종이와 천 조각을 겹친 혼합 재료 학생 작품 샘플</desc>
+  <rect width="840" height="630" fill="#eee7dc"/>
+  <path d="M96 82h246v176H96z" fill="#cfb482" opacity=".82"/>
+  <path d="M284 112l280-46 36 212-278 55z" fill="#f4eee3" stroke="#9a7b4b" stroke-width="5"/>
+  <path d="M557 177l180 52-55 210-207-54z" fill="#9bb2a3" opacity=".82"/>
+  <path d="M113 310l235-34 52 217-235 49z" fill="#c98e76" opacity=".84"/>
+  <path d="M380 360l280-4 5 170-266 21z" fill="#e8d4aa" opacity=".88"/>
+  <path d="M154 123c42 40 88 51 142 34M322 165c66 33 142 45 225 28M487 247c54 78 96 105 160 112M193 386c63 13 112 5 157-29M431 422c54 36 111 42 173 20" fill="none" stroke="#5a4c3b" stroke-width="7" stroke-linecap="round" opacity=".32"/>
+  <path d="M236 525c126-124 237-197 430-353" fill="none" stroke="#2f4f50" stroke-width="12" stroke-linecap="round" opacity=".22"/>
+  <circle cx="628" cy="140" r="42" fill="#394a4b" opacity=".28"/>
+  <circle cx="250" cy="212" r="28" fill="#fff5df" opacity=".7"/>
+  <path d="M108 88c16 155 44 302 96 461M341 65c-17 175-9 325 26 491M578 70c-29 132-27 278 6 443" fill="none" stroke="#ffffff" stroke-width="3" opacity=".38"/>
+</svg>

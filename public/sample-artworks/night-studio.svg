@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">밤의 작업실</title>
+  <desc id="desc">밤의 책상등과 작업 흔적을 그린 학생 서양화 샘플</desc>
+  <rect width="840" height="630" fill="#22222b"/>
+  <path d="M0 375c118-40 237-47 356-20 134 31 267 34 484-11v286H0z" fill="#443a38"/>
+  <path d="M472 83h220v190H472z" fill="#303c48" stroke="#776d61" stroke-width="8"/>
+  <path d="M498 112h73v55h-73zM594 112h73v55h-73zM498 189h73v55h-73zM594 189h73v55h-73z" fill="#c7a65a" opacity=".72"/>
+  <path d="M130 409l284-48 52 153-286 64z" fill="#eee5c9" stroke="#776d61" stroke-width="7"/>
+  <path d="M503 421l216 22-40 117-229-29z" fill="#2d4850" stroke="#776d61" stroke-width="7"/>
+  <path d="M278 343c-13-89 88-103 81-7" stroke="#d1a84d" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <circle cx="320" cy="320" r="45" fill="#e7bb53"/>
+  <path d="M320 318c-76 66-151 148-244 270M321 318c11 120 6 211-18 300M322 318c99 76 172 160 221 274" fill="none" stroke="#e6b95a" stroke-width="22" stroke-linecap="round" opacity=".2"/>
+  <path d="M175 444c69 8 138-4 208-34M181 485c76-10 141-5 207 16M528 458c49 41 93 48 132 19M516 505c63 29 113 31 150 6" fill="none" stroke="#1f2625" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+  <path d="M728 345c-21-88-19-166 7-234M90 101c49 83 63 164 42 242" fill="none" stroke="#c7a65a" stroke-width="8" stroke-linecap="round" opacity=".2"/>
+</svg>

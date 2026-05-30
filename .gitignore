@@ -1,0 +1,17 @@
+.next
+node_modules
+coverage
+.env
+.env*.local
+.vercel
+.local-data
+.playwright-mcp
+dist
+*.tsbuildinfo
+portfolio-*.png
+admin-studio*.png
+curation-*.png
+timeline-*.png
+
+.vercel
+.env*

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">운동장 오후</title>
+  <desc id="desc">학교 운동장의 오후 빛을 학생풍 색면으로 그린 샘플</desc>
+  <rect width="840" height="630" fill="#f2d99a"/>
+  <path d="M0 313h840v317H0z" fill="#d19a54"/>
+  <path d="M0 286c177 22 332 20 496-2 116-16 222-21 344-9v86c-233 2-435 0-840 7z" fill="#bc733f"/>
+  <path d="M86 115h608v190H86z" fill="#d7c397" stroke="#806847" stroke-width="7"/>
+  <path d="M131 150h65v48h-65zM225 150h65v48h-65zM319 150h65v48h-65zM413 150h65v48h-65zM507 150h65v48h-65zM601 150h65v48h-65zM132 225h65v48h-65zM225 225h65v48h-65zM319 225h65v48h-65zM413 225h65v48h-65zM507 225h65v48h-65zM601 225h65v48h-65z" fill="#9fb7b7" opacity=".86"/>
+  <path d="M0 481c172-51 311-77 460-94 129-15 248-8 380 31" fill="none" stroke="#f0c77f" stroke-width="16" stroke-linecap="round" opacity=".9"/>
+  <path d="M125 600c114-75 215-134 341-200M385 630c69-96 123-167 179-224M705 620c-79-81-146-138-242-209" fill="none" stroke="#f3dfb8" stroke-width="7" stroke-linecap="round" opacity=".75"/>
+  <circle cx="722" cy="86" r="45" fill="#f4bd55"/>
+  <path d="M80 398c48-23 95-19 136 8M570 372c62-18 112-11 161 18" fill="none" stroke="#755334" stroke-width="9" stroke-linecap="round" opacity=".35"/>
+</svg>

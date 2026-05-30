@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 630" role="img" aria-labelledby="title desc">
+  <title id="title">손의 구조 연습</title>
+  <desc id="desc">찰흙 손 구조물을 학생 조소처럼 표현한 샘플</desc>
+  <rect width="840" height="630" fill="#e9e1d8"/>
+  <ellipse cx="425" cy="526" rx="284" ry="54" fill="#9d8c7d" opacity=".32"/>
+  <path d="M334 414c-25-66-8-128 37-156 42-27 105-16 140 25 44 52 58 139 17 190-39 47-154 38-194-59z" fill="#b69074" stroke="#6f5646" stroke-width="8"/>
+  <path d="M380 265c-11-82-5-153 22-160 29-7 44 65 39 162" fill="#c29a7c" stroke="#6f5646" stroke-width="8"/>
+  <path d="M435 271c11-102 35-178 66-172 31 6 25 89-9 184" fill="#caa486" stroke="#6f5646" stroke-width="8"/>
+  <path d="M487 303c35-91 76-148 103-135 29 14 0 86-55 159" fill="#bd9678" stroke="#6f5646" stroke-width="8"/>
+  <path d="M520 347c54-64 105-94 128-74 21 19-20 72-90 114" fill="#b68d70" stroke="#6f5646" stroke-width="8"/>
+  <path d="M355 338c-58-40-118-52-136-24-16 26 31 68 112 87" fill="#b68d70" stroke="#6f5646" stroke-width="8"/>
+  <path d="M388 305c29 25 62 29 96 9M365 377c45 24 100 31 157 9M404 147c12 34 15 70 10 109M500 130c2 46-7 89-25 129M582 196c-10 39-27 74-55 109" fill="none" stroke="#7d6250" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+  <path d="M246 488c122-11 247 16 368 4" fill="none" stroke="#6f5646" stroke-width="10" stroke-linecap="round" opacity=".35"/>
+</svg>
